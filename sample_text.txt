@@ -1,0 +1,8 @@
+software testing is important for quality assurance
+testing helps find bugs and defects in software
+a good tester writes test cases and executes them
+automation testing can improve efficiency and coverage
+manual testing is still necessary for exploratory work
+software quality is everyones responsibility not just QA
+test early and test often to reduce development costs
+python is a great language for test automation scripts
